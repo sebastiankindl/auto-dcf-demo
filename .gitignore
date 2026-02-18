@@ -1,0 +1,112 @@
+# AutoDCF gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+
+# Data cache (local only)
+data/cache/
+
+# Reports (generated)
+reports/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# -------------------------------------------------
+# Secrets / local config
+# -------------------------------------------------
+.env
+.env.*
+!.env.example
+
+# -------------------------------------------------
+# Python cache / bytecode
+# -------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# -------------------------------------------------
+# Build / packaging artifacts
+# -------------------------------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+*.whl
+
+# -------------------------------------------------
+# Test / coverage artifacts
+# -------------------------------------------------
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.pytype/
+.ruff_cache/
+
+# -------------------------------------------------
+# Virtual environments
+# -------------------------------------------------
+.venv/
+venv/
+ENV/
+env/
+
+# -------------------------------------------------
+# Streamlit / app state
+# -------------------------------------------------
+.streamlit/secrets.toml
+.streamlit/cache/
+
+# -------------------------------------------------
+# Project runtime outputs (your repo-specific folders)
+# -------------------------------------------------
+data/cache/
+reports/
+*.xlsx
+
+# If you ever store other exports
+*.csv
+*.parquet
+
+# -------------------------------------------------
+# Logs
+# -------------------------------------------------
+*.log
+
+# -------------------------------------------------
+# OS / Editor files
+# -------------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# -------------------------------------------------
+# Jupyter (optional)
+# -------------------------------------------------
+.ipynb_checkpoints/

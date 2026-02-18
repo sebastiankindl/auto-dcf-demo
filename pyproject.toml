@@ -1,0 +1,40 @@
+[project]
+name = "autodcf"
+version = "0.1.0"
+description = "Production-quality enterprise valuation tool (AutoDCF) via Unleveled DCF using SEC EDGAR data."
+authors = [
+    {name = "Antigravity", email = "antigravity@example.com"},
+]
+dependencies = [
+    "requests",
+    "pandas",
+    "numpy",
+    "pydantic",
+    "streamlit",
+    "plotly",
+    "xlsxwriter",
+    "tenacity",
+    "python-dotenv",
+]
+requires-python = ">=3.9"
+readme = "README.md"
+license = {text = "MIT"}
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+
+[tool.setuptools.packages.find]
+include = ["autodcf*"]
+exclude = ["app*", "data*", "reports*", "scripts*", "tests*"]
+
+[tool.black]
+line-length = 88
+target-version = ['py39']
+
+[tool.isort]
+profile = "black"
